@@ -1,0 +1,54 @@
+2025-12-08 08:56:35,297 - src.server - INFO - ============================================================
+2025-12-08 08:56:35,303 - src.server - INFO - ============================================================
+2025-12-08 08:56:37,328 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.43.12:5000
+2025-12-08 08:56:37,328 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-08 08:56:49,796 - werkzeug - INFO - 127.0.0.1 - - [08/Dec/2025 08:56:49] "GET / HTTP/1.1" 200 -
+2025-12-08 08:56:50,011 - werkzeug - INFO - 127.0.0.1 - - [08/Dec/2025 08:56:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-08 09:10:58 - src.utils - INFO - ✅ 配置加载成功
+2025-12-08 09:10:58 - src.database - INFO - ✅ 数据库初始化成功
+2025-12-08 09:10:58 - src.utils - INFO - ✅ 数据库初始化完成
+2025-12-08 09:10:58 - src.utils - INFO - ✅ 认证系统初始化完成
+2025-12-08 09:10:58 - src.utils - INFO - ✅ 请求处理器初始化完成
+2025-12-08 09:10:58 - src.utils - INFO - ✅ TCP服务器初始化完成
+2025-12-08 09:10:58 - src.utils - INFO - ⏳ 正在启动服务器...
+2025-12-08 09:10:58 - src.server - INFO - ============================================================
+2025-12-08 09:10:58 - src.server - INFO - 🚀 TCP服务器成功启动！
+2025-12-08 09:10:58 - src.server - INFO - 📍 监听地址: 0.0.0.0:12245
+2025-12-08 09:10:58 - src.server - INFO - ⏰ 启动时间: 2025-12-08 09:10:58
+2025-12-08 09:10:58 - src.server - INFO - ============================================================
+2025-12-08 09:11:00 - src.ui_controller - INFO - 🎨 UI控制界面启动: http://localhost:5000
+2025-12-08 09:11:00 - src.utils - INFO - ✨ 系统启动完成！
+2025-12-08 09:11:00 - src.utils - INFO - 🌐 控制面板: http://localhost:5000
+2025-12-08 09:11:00 - src.utils - INFO - 📡 服务器端口: 12245
+2025-12-08 09:11:00 - src.utils - INFO - 📝 按 Ctrl+C 停止系统
+2025-12-08 09:11:00 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.43.12:5000
+2025-12-08 09:11:00 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-08 09:11:10 - werkzeug - INFO - 127.0.0.1 - - [08/Dec/2025 09:11:10] "GET / HTTP/1.1" 200 -
+2025-12-08 09:11:23 - werkzeug - INFO - 127.0.0.1 - - [08/Dec/2025 09:11:23] "GET / HTTP/1.1" 200 -
+2025-12-08 09:11:45 - werkzeug - INFO - 127.0.0.1 - - [08/Dec/2025 09:11:45] "GET / HTTP/1.1" 200 -
+2025-12-08 09:11:45 - werkzeug - INFO - 127.0.0.1 - - [08/Dec/2025 09:11:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-08 09:11:50 - werkzeug - INFO - 192.168.43.12 - - [08/Dec/2025 09:11:50] "GET / HTTP/1.1" 200 -
+2025-12-08 09:11:50 - werkzeug - INFO - 192.168.43.12 - - [08/Dec/2025 09:11:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-08 09:12:06 - src.server - INFO - ✅ 新的客户端连接: ('127.0.0.1', 10335)
+2025-12-08 09:12:06 - src.handlers - INFO - 📨 [('127.0.0.1', 10335)] 操作码=0, 参数=admin:123456
+2025-12-08 09:12:07 - src.handlers - INFO - 📨 [('127.0.0.1', 10335)] 操作码=2, 参数=1000:math
+2025-12-08 09:12:08 - src.handlers - INFO - 📨 [('127.0.0.1', 10335)] 操作码=1, 参数=1000
+2025-12-08 09:12:09 - src.handlers - INFO - 📨 [('127.0.0.1', 10335)] 操作码=5, 参数=
+2025-12-08 09:12:09 - src.server - INFO - 🔌 客户端 127.0.0.1:10335 断开连接
+2025-12-08 09:12:09 - src.server - INFO - ➖ 客户端 127.0.0.1:10335 连接关闭
+2025-12-08 09:12:10 - src.server - INFO - ✅ 新的客户端连接: ('127.0.0.1', 10341)
+2025-12-08 09:12:20 - src.handlers - ERROR - ❌ 处理请求时发生错误: slice(None, 50, None)
+2025-12-08 09:12:35 - src.utils - INFO - 
+
+🛑 接收到停止信号，正在关闭系统...
+2025-12-08 09:12:35 - src.server - INFO - 🛑 正在停止服务器...
+2025-12-08 09:12:35 - src.server - ERROR - ❌ 处理客户端 127.0.0.1:10341 时出错: [WinError 10038] 在一个非套接字上尝试了一个操作。
+2025-12-08 09:12:35 - src.server - INFO - ➖ 客户端 127.0.0.1:10341 连接关闭
+2025-12-08 09:12:36 - src.server - INFO - ✅ 服务器已停止
+2025-12-08 09:12:36 - src.utils - INFO - 👋 系统已安全停止
